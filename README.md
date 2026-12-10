@@ -1,8 +1,9 @@
-<h1 align="center">Hi, I'm Md. Fahim Karim 👋</h1>
-<h3 align="center">Data Science & AI Intern @ Prime Bank PLC | Knowledge Graphs | Graph-Based Fraud Detection | Machine Learning | IEEE TENCON 2026 Author</h3>
+<h1 align="center">Md. Fahim Karim</h1>
+<h3 align="center">Data Science & AI | Knowledge Graphs | Machine Learning</h3>
+<p align="center">Data Science & AI Intern at Prime Bank PLC &nbsp;|&nbsp; B.Sc. in CSE, AIUB (CGPA 3.92/4.00) &nbsp;|&nbsp; IEEE TENCON 2026 First Author</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2E9EF7&center=true&vCenter=true&width=750&lines=Data+Science+%26+AI+Intern+%40+Prime+Bank+PLC;Knowledge+Graphs+%7C+Neo4j+%7C+Cypher+%7C+Graph+Algorithms;Graph-Based+Fraud+Detection+for+Banking+Data;1st+Author+%40+IEEE+TENCON+2026;Python+%7C+ML+%7C+ETL+Pipelines+%7C+Full-Stack;Open+to+Data+Science%2C+ML+%26+Software+Engineering+Roles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=2E9EF7&center=true&vCenter=true&width=750&lines=Financial+Knowledge+Graphs+with+Neo4j;Graph-Based+Fraud+Detection;Machine+Learning+and+Data+Pipelines" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -15,13 +16,16 @@
 
 ### 🎯 About Me
 
-- 💼 **Intern, Data Science & AI Team at Prime NOW, Prime Bank PLC** (Aug 2026 to Present), working on financial knowledge graphs, automated banking data pipelines, and graph-based fraud detection
-- 🎓 **B.Sc. in Computer Science & Engineering**, American International University-Bangladesh (AIUB), 2023 to 2026, CGPA **3.92/4.00**
-- 🏆 **Dean's Honorable Mention** for five regular semesters
-- 📄 **First author** of a paper **accepted at IEEE TENCON 2026** (Bali, Indonesia) on lightweight deep learning for brain tumor MRI classification
-- 🌐 **Open-source contributor**: merged fix to the **Gaia Skill Tree** registry (PR #859), listed on the project's public contributor list
-- 🔍 Core strengths: **Python, Neo4j, Cypher, Graph Algorithms, ETL, Machine Learning, Full-Stack Development**
-- 📍 Based in Dhaka, Bangladesh | Open to **Data Science, Machine Learning, Data Engineering, and Software Engineering** roles
+I am a Data Science and AI intern at **Prime NOW, Prime Bank PLC**, where I build financial knowledge graphs, automated data pipelines, and graph-based fraud detection for banking data. I hold a **B.Sc. in Computer Science and Engineering** from **American International University-Bangladesh (AIUB)** with a CGPA of **3.92/4.00**, and I am the first author of a deep learning paper accepted at **IEEE TENCON 2026**.
+
+**Highlights**
+- Built a **Neo4j knowledge graph** and **automated ETL pipelines** (Python, Trino, MinIO) for real banking data
+- Developed a **graph-based fraud detection and prediction system** using graph algorithms
+- **96.91% accuracy** on multi-class brain tumor MRI classification with a lightweight MobileNetV4 model (IEEE TENCON 2026)
+- Deployed full-stack applications with **Next.js, TypeScript, PostgreSQL, and ASP.NET Core**
+- **Dean's Honorable Mention** for five semesters | Merged open-source contribution to **Gaia Skill Tree** (PR #859)
+
+**Open to:** Data Scientist, Machine Learning Engineer, Data Engineer, and Software Engineer roles &nbsp;|&nbsp; Dhaka, Bangladesh
 
 ---
 
