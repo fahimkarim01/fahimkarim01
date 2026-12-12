@@ -1,148 +1,86 @@
-<h1 align="center">Hi, I'm Md. Fahim Karim 👋</h1>
-<h3 align="center">Data Science & AI | Knowledge Graphs | Machine Learning | Data Engineering</h3>
+<p align="center">
+  <a href="https://fahimkarim01.github.io/">
+    <picture>
+      <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/fahimkarim01/fahimkarim01/HEAD/assets/banner-phone.svg">
+      <img src="assets/banner.svg" width="100%" alt="Md. Fahim Karim, Data Science & AI Intern at Prime NOW. Interests: large language models, agentic AI, knowledge graphs, deep learning, and data engineering.">
+    </picture>
+  </a>
+</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=2E9EF7&center=true&vCenter=true&width=750&lines=Knowledge+Graphs+and+Graph+Analytics;Machine+Learning+and+Applied+AI;Data+Pipelines+and+Full-Stack+Development" alt="Typing SVG" />
+  <a href="https://fahimkarim01.github.io/"><img src="assets/link-portfolio.svg" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/mdfahimkarim"><img src="assets/link-linkedin.svg" alt="LinkedIn"></a>
+  <a href="mailto:fahimkarim.aiub@gmail.com"><img src="assets/link-email.svg" alt="Email"></a>
 </p>
+
+**Data Science & AI Intern at Prime NOW**, part of Prime Bank PLC, working on knowledge graphs, data engineering, and applied AI. First author of a deep learning paper accepted at **IEEE TENCON 2026**. Interests include large language models, agentic AI, and graph-based learning.
+
+<h2><img src="assets/icon-experience.svg" height="28" align="top" alt=""> Experience</h2>
+
+**Data Science & AI Intern**, [Prime NOW](https://primenow.ai/), Prime Bank PLC<br>
+August 2026 – Present, Dhaka, Bangladesh
 
 <p align="center">
-  <a href="https://fahimkarim01.github.io/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/mdfahimkarim"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:fahimkarim.aiub@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <picture>
+    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/fahimkarim01/fahimkarim01/HEAD/assets/work-phone.svg">
+    <img src="assets/work.svg" alt="Banking data passes through ETL pipelines into a knowledge graph, which supports fraud detection.">
+  </picture>
 </p>
 
----
+- **Financial knowledge graph:** designed and implemented a Neo4j graph that converts relational banking data into connected entities and relationships, queried with Cypher.
+- **Automated ETL pipelines:** developed scheduled Python pipelines on Trino and MinIO, with incremental updates that avoid a full rebuild.
+- **Fraud detection and prediction:** built an automated system that applies graph algorithms to banking relationships and identifies potentially suspicious patterns.
+- **Internal reporting application:** building the frontend for accessing and viewing reports.
 
-### 🎯 About Me
+<h2><img src="assets/icon-projects.svg" height="28" align="top" alt=""> Projects</h2>
 
-I work on the Data Science & AI team at **Prime NOW, Prime Bank PLC**, where I build graph-based data systems for banking. My interests sit where data engineering, machine learning, and graph technology meet: modeling connected data, building the pipelines that feed it, and using it to answer real questions.
-
-- 💼 Intern, Data Science & AI Team at Prime NOW, Prime Bank PLC
-- 🎓 B.Sc. in Computer Science & Engineering, American International University-Bangladesh (AIUB)
-- 📄 First-author paper accepted at IEEE TENCON 2026
-- 🌐 Open-source contributor to the Gaia Skill Tree project
-- 📫 Open to roles in data science, machine learning, data engineering, and graph technologies
-
----
-
-### 💼 Experience
-
-**Intern, Data Science & AI Team | Prime NOW, Prime Bank PLC**
-*Dhaka, Bangladesh | August 2026 to Present*
-
-- Modeled relational banking data as a financial knowledge graph in Neo4j, making relationships between records queryable with Cypher for relationship-based analysis.
-- Built Python ETL pipelines on Trino and MinIO that load data into Neo4j on a schedule and update the graph incrementally instead of rebuilding it.
-- Developed a graph-based fraud detection and prediction system that runs graph algorithms over banking relationships to flag suspicious patterns. The system is currently in use.
-
----
-
-### 📄 Research
-
-**A Lightweight MobileNetV4 Framework for Efficient Multi-Class Brain Tumor MRI Classification**
-*First Author | Accepted at IEEE TENCON 2026, Bali, Indonesia*
-A compact deep learning model for classifying brain tumor types from MRI scans, designed to stay efficient without giving up accuracy. It reached 96.91% test accuracy and a 97.20% F1-score.
-
----
-
-### 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%">
-
-**🛡️ [Bengali Fraud Detector](https://github.com/fahimkarim01/fraud-detector)**
-Detects scam attempts in Bengali phone calls and SMS, aimed at mobile banking users such as bKash and Nagad customers. Speech is transcribed with BanglaASR and analyzed through a FastAPI backend.
-`Python` `FastAPI` `BanglaASR` `Next.js`
-
-**👁️ [ReviewEase AI](https://github.com/fahimkarim01/reviewease-ai)**
-Summarizes long product reviews into aspect-based summaries in English, Bangla, and Hindi for blind and visually impaired shoppers, using Llama 3.3 70B. Built to work with screen readers such as NVDA, JAWS, TalkBack, and VoiceOver.
-`Next.js` `TypeScript` `Llama 3.3 70B` `Web Speech API`
-
-</td>
-<td width="50%">
-
-**🩸 [RoktoBondhu](https://github.com/fahimkarim01/roktobondhu)**
-A deployed blood donation platform that connects donors with patients. Access control uses role-based authentication and PostgreSQL Row-Level Security, so donor contact details stay private.
-`Next.js` `TypeScript` `Supabase` `PostgreSQL`
-
-**🚨 [Emergency Support System](https://github.com/fahimkarim01/emergency-support-system)**
-An emergency response system with responder assignment and role-based access, built by a three-member team that I led. It exposes REST APIs documented with Swagger on a layered architecture.
-`ASP.NET Core 8` `Entity Framework Core` `SQL Server`
-
-</td>
-</tr>
-</table>
-
----
-
-### 🛠️ Technical Skills
-
-**Languages**
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Cypher-4581C3?style=flat-square&logo=neo4j&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white"/>
+<p align="center">
+  <a href="https://github.com/fahimkarim01/fraud-detector"><img src="assets/project-bengali-fraud-detector.svg" alt="Bengali Fraud Detector: scam detection for Bengali calls and messages"></a>
+  <a href="https://github.com/fahimkarim01/reviewease-ai"><img src="assets/project-reviewease-ai.svg" alt="ReviewEase AI: accessible product review summaries with an LLM"></a>
+  <a href="https://github.com/fahimkarim01/roktobondhu"><img src="assets/project-roktobondhu.svg" alt="RoktoBondhu: blood donor search and request platform"></a>
+  <a href="https://github.com/fahimkarim01/emergency-support-system"><img src="assets/project-emergency-support-system.svg" alt="Emergency Support System: emergency request and responder management"></a>
 </p>
 
-**Machine Learning**
-<p>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white"/>
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+- **Bengali Fraud Detector** transcribes call recordings with BanglaASR and checks the text, or a typed message, for common scam patterns with a rule-based classifier.<br>[Live demo](https://fraud-detector-bd.vercel.app/) · [Source code](https://github.com/fahimkarim01/fraud-detector)
+- **ReviewEase AI** uses Llama 3.3 70B to turn product reviews into pros and cons for each aspect, in English, Bangla, and Hindi, as text or speech.<br>[Live demo](https://revieweaseai.vercel.app/) · [Source code](https://github.com/fahimkarim01/reviewease-ai)
+- **RoktoBondhu** connects blood donors with people in need. Row Level Security restricts donor phone numbers to signed-in users.<br>[Live demo](https://roktobondhu-bd.vercel.app/) · [Source code](https://github.com/fahimkarim01/roktobondhu)
+- **Emergency Support System** follows each emergency request from submission to completion, with separate permissions for each role. Role: project lead.<br>[Source code](https://github.com/fahimkarim01/emergency-support-system)
+
+<h2><img src="assets/icon-research.svg" height="28" align="top" alt=""> Research and Open Source</h2>
+
+<p align="center">
+  <a href="https://fahimkarim01.github.io/#/research"><img src="assets/research-paper.svg" alt="Conference paper, accepted: A Lightweight MobileNetV4 Framework for Efficient Multi-Class Brain Tumor MRI Classification"></a>
+  <a href="https://github.com/gaia-research/gaia-skill-tree/pull/859"><img src="assets/open-source.svg" alt="Gaia Skill Tree, merged: corrected a registry entry that blocked skill installation"></a>
 </p>
 
-**Graph & Data Engineering**
-<p>
-  <img src="https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Trino-DD00A1?style=flat-square&logo=trino&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MinIO-C72E49?style=flat-square&logo=minio&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Apache_Superset-20A6C9?style=flat-square&logo=apachesuperset&logoColor=white"/>
+- **A Lightweight MobileNetV4 Framework for Efficient Multi-Class Brain Tumor MRI Classification.** First author. Accepted at [IEEE TENCON 2026](https://tencon2026.ieee.id/), Bali, Indonesia.
+- **[Gaia Skill Tree](https://github.com/gaia-research/gaia-skill-tree)**, a public registry of AI agent skills. Corrected a registry entry that blocked skill installation, merged as [pull request #859](https://github.com/gaia-research/gaia-skill-tree/pull/859).
+
+<h2><img src="assets/icon-skills.svg" height="28" align="top" alt=""> Technical Skills</h2>
+
+<p align="center">
+  <img src="assets/skills-ai-and-machine-learning.svg" alt="AI and Machine Learning: PyTorch, TensorFlow, Keras, scikit-learn">
+  <img src="assets/skills-graph-technologies.svg" alt="Graph Technologies: Neo4j, Cypher, knowledge graphs, graph data modeling, graph algorithms">
+  <img src="assets/skills-data-engineering.svg" alt="Data Engineering: Trino, MinIO, Apache Airflow, Apache Superset, ETL pipelines, workflow automation">
+  <img src="assets/skills-programming-languages.svg" alt="Programming Languages: Python, JavaScript, TypeScript, C#, Java">
+  <img src="assets/skills-databases.svg" alt="Databases: SQL, PostgreSQL, MySQL, SQL Server, SQLite, Supabase">
+  <img src="assets/skills-web-development.svg" alt="Web Development: FastAPI, ASP.NET Core, Node.js, React, Next.js, Ant Design, Tailwind CSS, REST APIs">
+  <picture>
+    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/fahimkarim01/fahimkarim01/HEAD/assets/skills-tools-phone.svg">
+    <img src="assets/skills-tools.svg" alt="Tools and Platforms: Git, GitHub, Docker, Linux">
+  </picture>
 </p>
 
-**Databases**
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white"/>
-</p>
+<h2><img src="assets/icon-education.svg" height="28" align="top" alt=""> Education</h2>
 
-**Backend & Frontend**
-<p>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
-</p>
+**B.Sc. in Computer Science and Engineering**, [American International University-Bangladesh (AIUB)](https://www.aiub.edu/)
 
-**Tools**
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
-</p>
+- CGPA: 3.92 / 4.00
+- Dean's Honorable Mention in five regular semesters
 
 ---
 
-### 🌱 Academics & Open Source
-
-- **Academic recognition:** Dean's List / Dean's Honorable Mention, Faculty of Science and Technology, AIUB, for five semesters, with a CGPA of 3.92/4.00.
-- **Open source, Gaia Skill Tree:** Fixed a skill installation failure caused by missing GitHub URL metadata in the registry. The fix was merged as PR #859, and I was added to the project's contributor list.
-
----
-
-### 📊 GitHub Activity
-
-- 🐍 **Python:** machine learning, data pipelines, and graph work
-- 📘 **TypeScript:** full-stack web applications with Next.js and Supabase
-- 💻 **C#:** backend services and REST APIs with ASP.NET Core
-
----
-
-<p align="center"><i>Thanks for stopping by. The best way to reach me is through LinkedIn or email.</i></p>
+<p align="center">
+  Open to inquiries about professional opportunities, research, and collaboration.<br>
+  <a href="mailto:fahimkarim.aiub@gmail.com">fahimkarim.aiub@gmail.com</a>
+</p>
